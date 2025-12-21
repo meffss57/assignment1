@@ -13,7 +13,7 @@ public class Point {
         double dx = this.x - dest.x;
         double dy = this.y - dest.y;
         return Math.sqrt(dx * dx + dy * dy);
-    }  //этот метод вызывается в шейп
+    }
 
     @Override
     public String toString() {

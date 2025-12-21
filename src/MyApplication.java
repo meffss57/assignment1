@@ -20,7 +20,7 @@ public class MyApplication {
             double x = sc.nextDouble();
             double y = sc.nextDouble();
 
-            Point point = new Point(x, y);  //вызываю метод поинт через обьект
+            Point point = new Point(x, y);
             shape.addPoint(point);
         }
 
